@@ -1,4 +1,4 @@
-Senior software developer from Brazil focused on open source and developer tools: build and deploy pipelines, type-safe APIs, code generators and, lately, agent harnesses. Most of my work is TypeScript, with Rust where it pays off.
+Senior software developer from Brazil focused on open source and developer tools: build and deploy pipelines, type-safe APIs, code generators and, lately, agent harnesses.
 
 #### links
 
@@ -13,6 +13,7 @@ Senior software developer from Brazil focused on open source and developer tools
 - [prisma-json-types-generator](https://github.com/arthurfiorette/prisma-json-types-generator): type-safe JSON columns for Prisma schemas.
 - [proposal-try-operator](https://github.com/arthurfiorette/proposal-try-operator): ergonomic, inline error handling for JavaScript.
 - [kitajs](https://github.com/kitajs): type-safe backend framework for Fastify and a fast JSX-to-HTML runtime.
+- [devlanes](https://github.com/devlanes): Parallel local and remote dev environments.
 - [tinylibs](https://github.com/arthurfiorette/tinylibs): the small libraries behind the ones above.
 
 #### writing
